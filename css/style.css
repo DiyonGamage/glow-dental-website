@@ -2,7 +2,7 @@
    Glow Dental by Dr. Abi
    Palette: ivory paper, mauve from the logo, brass from the lamp and
    chairs, plum ink, and the real Lotus Tower colours (magenta, teal, gold).
-   Type: Fraunces (display) + Hanken Grotesk (text).
+   Type: Bodoni Moda (display) + Hanken Grotesk (text).
    ============================================================ */
 
 :root {
@@ -24,7 +24,7 @@
   --line: rgba(36, 24, 32, .14);
   --line-l: rgba(247, 242, 236, .16);
 
-  --serif: "Fraunces", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --serif: "Bodoni Moda", Didot, "Bodoni MT", Georgia, "Times New Roman", serif;
   --sans: "Hanken Grotesk", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
 
   --ease: cubic-bezier(.2, .7, .2, 1);
@@ -59,7 +59,7 @@ address { font-style: normal; }
 svg use { pointer-events: none; }
 
 /* ---------- type ---------- */
-.h2 { font-family: var(--serif); font-weight: 350; font-size: clamp(2.2rem, 4.3vw, 3.7rem); line-height: 1.06; letter-spacing: -.022em; text-wrap: balance; font-variation-settings: "opsz" 120; }
+.h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.2rem, 4.3vw, 3.7rem); line-height: 1.08; letter-spacing: -.022em; text-wrap: balance; }
 .h2--light { color: var(--ivory); }
 .lede { font-size: clamp(1.05rem, 1.35vw, 1.2rem); color: var(--ink-2); max-width: 34em; margin-top: 1.3em; line-height: 1.6; }
 .label { display: inline-flex; align-items: center; gap: 12px; font-size: .74rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--brass-d); margin-bottom: 20px; }
@@ -113,7 +113,7 @@ svg use { pointer-events: none; }
 .menu { position: fixed; inset: 0; z-index: 90; background: var(--plum); color: var(--ivory); visibility: hidden; opacity: 0; transition: opacity .35s, visibility 0s .35s; overflow-y: auto; }
 .menu.is-open { visibility: visible; opacity: 1; transition: opacity .35s; }
 .menu__inner { min-height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: calc(var(--nav-h) + 24px) var(--gutter) 36px; }
-.menu__list a { display: block; font-family: var(--serif); font-size: clamp(2rem, 9vw, 3rem); font-weight: 350; line-height: 1.2; padding: 6px 0; border-bottom: 1px solid var(--line-l); }
+.menu__list a { display: block; font-family: var(--serif); font-size: clamp(2rem, 9vw, 3rem); font-weight: 400; line-height: 1.2; padding: 6px 0; border-bottom: 1px solid var(--line-l); }
 .menu__foot { display: grid; gap: 12px; justify-items: start; font-size: .92rem; color: rgba(247, 242, 236, .7); }
 
 /* ---------- hero ---------- */
@@ -124,8 +124,8 @@ svg use { pointer-events: none; }
   linear-gradient(90deg, rgba(36, 24, 32, .72) 0%, rgba(36, 24, 32, .5) 34%, rgba(36, 24, 32, 0) 62%),
   linear-gradient(180deg, rgba(36, 24, 32, .5) 0%, rgba(36, 24, 32, 0) 22%); }
 .hero__inner { position: relative; z-index: 2; height: 100%; display: flex; align-items: center; padding-top: var(--nav-h); }
-.hero__copy { max-width: 36rem; }
-.hero h1 { font-family: var(--serif); font-weight: 300; font-size: clamp(3rem, 6.4vw, 5.9rem); line-height: .98; letter-spacing: -.03em; text-wrap: balance; font-variation-settings: "opsz" 144; }
+.hero__copy { max-width: 40rem; }
+.hero h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(3rem, 6.2vw, 5.6rem); line-height: 1.02; letter-spacing: -.035em; text-wrap: balance; }
 .hero__lede { margin-top: 1.5em; font-size: clamp(1.05rem, 1.4vw, 1.2rem); color: rgba(247, 242, 236, .9); max-width: 29em; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 .hero__meta { display: flex; align-items: center; gap: 12px; margin-top: 30px; font-size: .92rem; color: rgba(247, 242, 236, .85); }
@@ -165,7 +165,7 @@ svg use { pointer-events: none; }
 .facts__grid { display: grid; grid-template-columns: repeat(4, 1fr); }
 .facts__grid > div { padding: 30px 28px; border-left: 1px solid var(--line); }
 .facts__grid > div:first-child { border-left: 0; padding-left: 0; }
-.facts dt { font-family: var(--serif); font-weight: 350; font-size: clamp(1.9rem, 3vw, 2.6rem); line-height: 1; letter-spacing: -.02em; }
+.facts dt { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 3vw, 2.6rem); line-height: 1; letter-spacing: -.02em; }
 .facts dt small { font-size: .5em; color: var(--mauve-d); font-family: var(--sans); font-weight: 500; letter-spacing: 0; }
 .facts dd { margin-top: 8px; font-size: .9rem; color: var(--ink-2); line-height: 1.4; max-width: 17em; }
 
@@ -243,7 +243,7 @@ svg use { pointer-events: none; }
 /* ---------- reviews ---------- */
 .reviews__head { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; flex-wrap: wrap; margin-bottom: clamp(36px, 5vw, 60px); }
 .rating { display: flex; align-items: center; gap: 16px; }
-.rating b { font-family: var(--serif); font-weight: 300; font-size: 4.6rem; line-height: .9; letter-spacing: -.03em; }
+.rating b { font-family: var(--serif); font-weight: 400; font-size: 4.6rem; line-height: .9; letter-spacing: -.03em; }
 .rating > span { font-size: .9rem; color: var(--ink-2); line-height: 1.5; }
 .reviews__grid { display: grid; grid-template-columns: 300px 1fr; gap: clamp(28px, 5vw, 72px); align-items: start; }
 .video { position: relative; aspect-ratio: 9 / 16; border-radius: var(--r); overflow: hidden; background: var(--plum); box-shadow: 0 30px 60px -34px rgba(36, 24, 32, .6); }
@@ -256,9 +256,9 @@ svg use { pointer-events: none; }
 .video__label { font-size: .8rem; font-weight: 600; letter-spacing: .06em; }
 .quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .quote { padding: 28px; border: 1px solid var(--line); border-radius: 10px; background: #fff9; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; }
-.quote p { font-family: var(--serif); font-size: 1.2rem; line-height: 1.4; font-weight: 350; }
+.quote p { font-family: var(--serif); font-size: 1.2rem; line-height: 1.4; font-weight: 400; }
 .quote--lead { grid-column: 1 / -1; padding: clamp(28px, 4vw, 48px); background: var(--plum); color: var(--ivory); border-color: var(--plum); }
-.quote--lead p { font-size: clamp(1.45rem, 2.4vw, 2.1rem); line-height: 1.28; font-weight: 300; letter-spacing: -.012em; }
+.quote--lead p { font-size: clamp(1.45rem, 2.4vw, 2.1rem); line-height: 1.28; font-weight: 400; letter-spacing: -.012em; }
 .quote footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; font-size: .86rem; color: var(--ink-2); }
 .quote--lead footer { color: rgba(247, 242, 236, .7); }
 .quote footer b { font-weight: 600; color: var(--ink); }
@@ -334,7 +334,7 @@ svg use { pointer-events: none; }
 .cta__media { position: relative; overflow: hidden; background: #1a1217; }
 .cta__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; }
 .cta__copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(40px, 7vw, 110px); }
-.cta__copy .h2 { font-size: clamp(3rem, 6vw, 5.4rem); font-weight: 300; }
+.cta__copy .h2 { font-size: clamp(3rem, 6vw, 5.4rem); font-weight: 400; }
 .cta__lede { margin-top: 1.2em; max-width: 26em; color: rgba(247, 242, 236, .8); font-size: 1.1rem; }
 .cta__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 
@@ -365,7 +365,7 @@ svg use { pointer-events: none; }
 .sheet__grab { display: none; }
 .sheet__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; padding: 26px 30px 18px; border-bottom: 1px solid var(--line); }
 .sheet__head .label { margin-bottom: 8px; }
-.sheet__head h2 { font-family: var(--serif); font-weight: 350; font-size: 1.9rem; line-height: 1.08; letter-spacing: -.015em; max-width: 12em; }
+.sheet__head h2 { font-family: var(--serif); font-weight: 400; font-size: 1.9rem; line-height: 1.08; letter-spacing: -.015em; max-width: 12em; }
 .sheet__x { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; transition: background .25s; flex: none; }
 .sheet__x:hover { background: var(--ivory-2); }
 .sheet__body { flex: 1; overflow-y: auto; padding: 6px 30px 30px; overscroll-behavior: contain; scroll-behavior: smooth; }
@@ -403,7 +403,7 @@ svg use { pointer-events: none; }
 .bsend { width: 100%; }
 .bdone { padding: 60px 34px; text-align: center; display: grid; justify-items: center; gap: 12px; margin: auto 0; }
 .bdone__tick { width: 80px; margin-bottom: 8px; fill: none; stroke: var(--teal); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-.bdone h3 { font-family: var(--serif); font-size: 2rem; font-weight: 350; }
+.bdone h3 { font-family: var(--serif); font-size: 2rem; font-weight: 400; }
 .bdone p { color: var(--ink-2); max-width: 24em; }
 .sheet__panel.is-done .sheet__body { display: none; }
 
