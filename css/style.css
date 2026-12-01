@@ -2,7 +2,7 @@
    Glow Dental by Dr. Abi
    Palette: ivory paper, mauve from the logo, brass from the lamp and
    chairs, plum ink, and the real Lotus Tower colours (magenta, teal, gold).
-   Type: Bodoni Moda (display) + Hanken Grotesk (text).
+   Type: Newsreader (display) + Manrope (text).
    ============================================================ */
 
 :root {
@@ -24,8 +24,8 @@
   --line: rgba(36, 24, 32, .14);
   --line-l: rgba(247, 242, 236, .16);
 
-  --serif: "Bodoni Moda", Didot, "Bodoni MT", Georgia, "Times New Roman", serif;
-  --sans: "Hanken Grotesk", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --serif: "Newsreader", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --sans: "Manrope", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
 
   --ease: cubic-bezier(.2, .7, .2, 1);
   --gutter: clamp(20px, 4vw, 48px);
@@ -37,8 +37,8 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 12px); }
 body {
-  margin: 0; font-family: var(--sans); font-weight: 400; font-size: 1.0625rem; line-height: 1.62;
-  color: var(--ink); background: var(--ivory); overflow-x: hidden; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  margin: 0; font-family: var(--sans); font-weight: 400; font-size: 1.0625rem; line-height: 1.65;
+  color: var(--ink); background: var(--ivory); overflow-x: hidden; font-synthesis: none; text-rendering: auto;
 }
 body.is-locked { overflow: hidden; }
 img, video, svg { display: block; max-width: 100%; }
@@ -59,14 +59,14 @@ address { font-style: normal; }
 svg use { pointer-events: none; }
 
 /* ---------- type ---------- */
-.h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.2rem, 4.3vw, 3.7rem); line-height: 1.08; letter-spacing: -.022em; text-wrap: balance; }
+.h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.2rem, 4.3vw, 3.7rem); line-height: 1.1; letter-spacing: -.018em; text-wrap: balance; }
 .h2--light { color: var(--ivory); }
 .lede { font-size: clamp(1.05rem, 1.35vw, 1.2rem); color: var(--ink-2); max-width: 34em; margin-top: 1.3em; line-height: 1.6; }
 .label { display: inline-flex; align-items: center; gap: 12px; font-size: .74rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--brass-d); margin-bottom: 20px; }
 .label::before { content: ""; width: 28px; height: 1px; background: currentColor; }
 .label--light { color: var(--brass-l); }
 .fine { font-size: .84rem; color: var(--ink-2); margin-top: 20px; max-width: 40em; }
-.fine--light { color: rgba(247, 242, 236, .6); }
+.fine--light { color: rgba(247, 242, 236, .76); }
 .stars { color: #e3a63b; letter-spacing: .08em; }
 
 /* ---------- buttons ---------- */
@@ -95,7 +95,7 @@ svg use { pointer-events: none; }
 .brand__t { white-space: nowrap; font-family: var(--serif); font-size: 1.35rem; font-weight: 400; line-height: 1; letter-spacing: -.01em; display: grid; gap: 3px; }
 .brand__t small { font-family: var(--sans); font-size: .66rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; opacity: .72; }
 .nav__links { display: flex; gap: clamp(18px, 2.4vw, 34px); font-size: .92rem; font-weight: 500; }
-.nav__links a { position: relative; padding: 6px 0; opacity: .88; transition: opacity .2s; }
+.nav__links a { position: relative; padding: 6px 0; opacity: .95; transition: opacity .2s; }
 .nav__links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
 .nav__links a:hover, .nav__links a.is-on { opacity: 1; }
 .nav__links a:hover::after, .nav__links a.is-on::after { transform: scaleX(1); }
@@ -114,7 +114,7 @@ svg use { pointer-events: none; }
 .menu.is-open { visibility: visible; opacity: 1; transition: opacity .35s; }
 .menu__inner { min-height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; padding: calc(var(--nav-h) + 24px) var(--gutter) 36px; }
 .menu__list a { display: block; font-family: var(--serif); font-size: clamp(2rem, 9vw, 3rem); font-weight: 400; line-height: 1.2; padding: 6px 0; border-bottom: 1px solid var(--line-l); }
-.menu__foot { display: grid; gap: 12px; justify-items: start; font-size: .92rem; color: rgba(247, 242, 236, .7); }
+.menu__foot { display: grid; gap: 12px; justify-items: start; font-size: .92rem; color: rgba(247, 242, 236, .82); }
 
 /* ---------- hero ---------- */
 .hero { position: relative; height: clamp(680px, 100svh, 1040px); background: #2f2840; color: var(--ivory); overflow: hidden; isolation: isolate; }
@@ -124,11 +124,11 @@ svg use { pointer-events: none; }
   linear-gradient(90deg, rgba(36, 24, 32, .72) 0%, rgba(36, 24, 32, .5) 34%, rgba(36, 24, 32, 0) 62%),
   linear-gradient(180deg, rgba(36, 24, 32, .5) 0%, rgba(36, 24, 32, 0) 22%); }
 .hero__inner { position: relative; z-index: 2; height: 100%; display: flex; align-items: center; padding-top: var(--nav-h); }
-.hero__copy { max-width: 40rem; }
-.hero h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(3rem, 6.2vw, 5.6rem); line-height: 1.02; letter-spacing: -.035em; text-wrap: balance; }
-.hero__lede { margin-top: 1.5em; font-size: clamp(1.05rem, 1.4vw, 1.2rem); color: rgba(247, 242, 236, .9); max-width: 29em; }
+.hero__copy { max-width: 44rem; }
+.hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(3rem, 6.2vw, 5.6rem); line-height: 1.03; letter-spacing: -.02em; text-wrap: balance; }
+.hero__lede { margin-top: 1.5em; font-size: clamp(1.05rem, 1.4vw, 1.2rem); font-weight: 450; color: rgba(247, 242, 236, .96); max-width: 29em; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
-.hero__meta { display: flex; align-items: center; gap: 12px; margin-top: 30px; font-size: .92rem; color: rgba(247, 242, 236, .85); }
+.hero__meta { display: flex; align-items: center; gap: 12px; margin-top: 30px; font-size: .92rem; font-weight: 500; color: rgba(247, 242, 236, .92); }
 .hero__meta b { font-weight: 600; color: #fff; }
 .hero__tag { position: absolute; z-index: 2; right: var(--gutter); bottom: 30px; display: grid; gap: 2px; text-align: right; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(247, 242, 236, .75); padding-right: 16px; border-right: 1px solid var(--brass-l); transition: color .25s; }
 .hero__tag b { font-weight: 600; color: var(--ivory); letter-spacing: .1em; }
